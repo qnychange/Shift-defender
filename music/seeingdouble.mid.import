@@ -1,0 +1,14 @@
+[remap]
+
+importer="com.nlaha.godotmidi"
+type="MidiResource"
+uid="uid://dhotu6a1d7850"
+path="res://.godot/imported/seeingdouble.mid-603ef9fb2e9ffc54332fd2a0c04f4265.res"
+
+[deps]
+
+source_file="res://music/seeingdouble.mid"
+dest_files=["res://.godot/imported/seeingdouble.mid-603ef9fb2e9ffc54332fd2a0c04f4265.res"]
+
+[params]
+
